@@ -1,0 +1,13 @@
+----HTML----
+Linha 7: O Script não está linkado com o index.html, logo o "defer" e "type= module" não estão no código.
+
+----Sript----
+Linha 1: Falta o "async" antes de function
+Linha 5 e 11: Falta "await" depois do sinal =
+Linha 5, 7 e 11: "resposta" está em português e não está em caixa alta.
+Linha 1 e 2: "id"(1)  "ID"(2)  estão escritos de maneiras diferentes.
+Linha 16: Ausência do "(error)" após o "Catch" 
+Linha 7: Não possui o sinal de "!" antes de "RESPONSE"
+Linha 15: Palavra em português "título"
+
+
